@@ -81,7 +81,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               <div className="w-full flex-1 flex items-center justify-center bg-white border border-[#E5E5E5] rounded-xl p-6 sm:p-8 min-h-[240px]">
                 {!logoError ? (
                   <img
-                    src="/assets/aistudio/Gemini_Generated_Image_ecloxgecloxgeclo_b74e2291.png"
+                    src="./assets/aistudio/Gemini_Generated_Image_ecloxgecloxgeclo_b74e2291.png"
                     alt="MealMatch official logo featuring a red heart location pin over a bowl"
                     referrerPolicy="no-referrer"
                     onError={() => setLogoError(true)}
