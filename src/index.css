@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --color-brand-red: #D91B24;
+    --color-brand-red-dark: #B5141C;
+    --color-ink: #111217;
+    --color-muted: #27272A;
+    --color-surface: #FFFFFF;
+    --color-border: #D4D4D8;
+  }
+
+  html,
+  body {
+    font-family: var(--font-body);
+    font-size: 16px;
+    color: var(--color-ink);
+    background-color: #FFFFFF;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Custom accessible range slider styling in brand red & obsidian */
+input[type="range"].mealmatch-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: #E5E5E5;
+  outline: none;
+}
+
+input[type="range"].mealmatch-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #D91B24;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 8px rgba(17, 18, 23, 0.22);
+  cursor: pointer;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].mealmatch-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+
+input[type="range"].mealmatch-slider::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #D91B24;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 8px rgba(17, 18, 23, 0.22);
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

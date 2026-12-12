@@ -1,0 +1,6 @@
+{
+  "name": "MealMatch",
+  "description": "MSU-IIT Canteen Menu & Budget Finder helping students and staff find affordable, available meals across all 10 university canteen stalls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
